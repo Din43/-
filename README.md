@@ -1,4 +1,4 @@
-![глобальное потипления](https://тоцдод.рф/k2en/wp-content/uploads/sites/2/2023/01/Y0m1kDxcM1vi8eKKpbZwaMZXTSFkHTkGm7tbATHK-1024x536.jpeg)
+![глобальное потипления](https://img.freepik.com/premium-vector/global-warming-concept-illustration_114360-8480.jpg?semt=ais_hybrid&w=740&q=80)
 ## -моя идея для прокета:
 > Предложить меры по предотвращению и смягчению последствий.
 ## струутура проекта:
